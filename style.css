@@ -1,0 +1,550 @@
+/* CSS Variables - Clean Light Theme with Dark Blue & Dark Red Accents */
+:root {
+  --primary-color: #b91c1c; /* Dark Red for buttons, highlights, and actions */
+  --primary-hover: #991b1b; /* Slightly darker red for hover states */
+  --secondary-color: #0b1121; /* Dark Blue for headings, logos, and strong accents */
+
+  --bg-main: #f8fafc; /* Light grayish-white for the main background */
+  --bg-card: #ffffff; /* Pure white for sections, cards, and nav */
+
+  --text-main: #334155; /* Dark slate gray for highly readable paragraph text */
+  --text-muted: #64748b; /* Lighter gray for secondary text */
+  --border-light: #e2e8f0; /* Soft gray for borders */
+
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.05);
+  --shadow-lg:
+    0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* Prevent body scroll when modal is open */
+body.modal-open {
+  overflow: hidden;
+}
+
+/* Slimmer Navigation */
+header {
+  background-color: var(--bg-card);
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid var(--border-light);
+  box-shadow: var(--shadow-md);
+  height: 60px;
+  display: flex;
+  align-items: center;
+  padding: 0 5%;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.logo-container {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  font-size: 1.2rem;
+  color: var(--secondary-color); /* Dark Blue Logo */
+  height: min-content;
+}
+
+.logo {
+  height: 2rem;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  color: var(--text-main);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: var(--primary-color); /* Dark Red on hover */
+}
+
+/* Sections Base */
+section {
+  padding: 6rem 5% 4rem;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+h2 {
+  font-size: 2.2rem;
+  margin-bottom: 2.5rem;
+  text-align: center;
+  color: var(--secondary-color); /* Dark Blue Headings */
+}
+
+/* Hero Section (Side-by-Side) */
+#hero {
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--bg-main);
+  gap: 4rem;
+}
+
+.hero-content {
+  flex: 1;
+  max-width: 600px;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+  color: var(--secondary-color); /* Dark Blue */
+  line-height: 1.2;
+}
+
+.hero-content h2 {
+  font-size: 1.4rem;
+  color: var(--text-muted);
+  text-align: left;
+  margin-bottom: 1.2rem;
+  font-weight: 500;
+}
+
+.highlight {
+  color: var(--primary-color); /* Dark Red Highlight */
+}
+
+.highlight-name {
+  color: var(--secondary-color);
+  font-weight: bold;
+}
+
+.hero-content p {
+  font-size: 1rem;
+  color: var(--text-main);
+  margin-bottom: 2rem;
+}
+
+/* Responsive, Natural-Ratio Profile Photo */
+.hero-image-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.profile-pic {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: var(--shadow-lg);
+  border: 4px solid var(--bg-card);
+  display: block;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 0.7rem 1.8rem;
+  background-color: var(--primary-color); /* Dark Red */
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition:
+    background 0.3s ease,
+    transform 0.2s ease;
+}
+
+.btn:hover {
+  background-color: var(--primary-hover);
+  transform: translateY(-2px);
+}
+
+/* About Section */
+#about {
+  background-color: var(--bg-card);
+} /* Pure White Background */
+
+.about-container {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.skills-list {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  list-style: none;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.skills-list li {
+  background-color: var(--bg-main);
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  color: var(--secondary-color); /* Dark Blue text for skills */
+  font-weight: 600;
+  font-size: 0.85rem;
+  border: 1px solid var(--border-light);
+}
+
+/* Projects Section */
+#projects {
+  background-color: var(--bg-main);
+} /* Grayish-White Background */
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+  justify-content: center;
+}
+
+.project-card {
+  background-color: var(--bg-card);
+  border-radius: 10px;
+  padding: 1.5rem;
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-md);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--primary-color); /* Border turns dark red on hover */
+}
+
+.project-image {
+  height: 180px;
+  background-color: var(--bg-main);
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+  color: var(--text-muted);
+  font-weight: bold;
+  font-size: 0.9rem;
+  border: 1px dashed var(--border-light);
+}
+
+.project-card h3 {
+  margin-bottom: 0.3rem;
+  color: var(--secondary-color); /* Dark Blue Titles */
+  font-size: 1.25rem;
+}
+
+.project-card p {
+  color: var(--text-main);
+  margin-bottom: 1.5rem;
+  flex-grow: 1;
+  font-size: 0.95rem;
+}
+
+/* Hide the rich text description on the main project cards */
+.project-rich-desc {
+  display: none;
+}
+
+.view-details-btn {
+  background: none;
+  border: none;
+  color: var(--primary-color); /* Dark Red text */
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: bold;
+  padding: 0;
+  text-align: left;
+  transition: color 0.3s ease;
+}
+
+.view-details-btn:hover {
+  color: var(--primary-hover);
+  text-decoration: underline;
+}
+
+/* Connect Section */
+#connect {
+  background-color: var(--bg-card); /* Pure White Background */
+  text-align: center;
+  min-height: 50vh;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+}
+
+.social-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.8rem 1.8rem;
+  font-size: 1rem;
+  font-weight: bold;
+  color: var(--secondary-color); /* Dark Blue text */
+  background-color: var(--bg-card);
+  border: 2px solid var(--secondary-color); /* Dark Blue border */
+  border-radius: 8px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.social-btn:hover {
+  border-color: var(--primary-color); /* Shifts to Dark Red on hover */
+  color: var(--primary-color);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 2rem;
+  background-color: var(--bg-main);
+  border-top: 1px solid var(--border-light);
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+/* --- Polished Full-Screen Modal Styles --- */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+}
+
+/* Modal overlay uses the Dark Blue with opacity for a cohesive look */
+.modal-overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(11, 17, 33, 0.7);
+  backdrop-filter: blur(5px);
+}
+
+.modal-content {
+  width: 90%;
+  max-width: 1000px;
+  height: 90vh;
+  background-color: var(--bg-card); /* Pure White */
+  position: relative;
+  top: 5vh;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 12px;
+  padding: 4rem 4rem 3rem;
+  overflow-y: auto;
+  box-shadow: var(--shadow-lg);
+  animation: zoomUp 0.3s ease;
+}
+
+@keyframes zoomUp {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 50px) scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1);
+  }
+}
+
+.close-btn {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  color: var(--text-muted);
+  font-size: 2.5rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: color 0.3s ease;
+  z-index: 1001;
+}
+
+.close-btn:hover {
+  color: var(--primary-color); /* Dark Red on hover */
+}
+
+/* Modal Inner Content Structure */
+.modal-inner-container {
+  width: 100%;
+  margin: 0 auto;
+}
+
+.modal-video-wrapper {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background-color: #000;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 2rem;
+  box-shadow: var(--shadow-md);
+}
+
+.modal-video-wrapper video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Technical Stack Styling */
+.modal-meta {
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.modal-meta-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 0.2rem;
+  color: var(--secondary-color); /* Dark Blue */
+}
+
+.modal-meta-subtitle {
+  font-size: 1rem;
+  color: var(--text-muted);
+  margin-bottom: 0.75rem;
+}
+
+.modal-tech-list {
+  display: flex;
+  gap: 0.6rem;
+  list-style: none;
+  flex-wrap: wrap;
+}
+
+.modal-tech-list li {
+  background-color: var(--bg-main);
+  color: var(--secondary-color); /* Dark Blue */
+  border: 1px solid var(--border-light);
+  padding: 0.3rem 0.9rem;
+  border-radius: 15px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+/* Detail Description Styling */
+.modal-details {
+  margin-bottom: 2.5rem;
+}
+
+.modal-details h4 {
+  color: var(--secondary-color); /* Dark Blue */
+  margin-bottom: 0.5rem;
+}
+
+.modal-details p {
+  font-size: 1rem;
+  color: var(--text-main);
+  line-height: 1.8;
+  margin-bottom: 0.75rem;
+}
+
+/* Add a little spacing to bullet points inside the modal */
+.modal-details ul {
+  margin-left: 1.5rem;
+  margin-top: 0.5rem;
+  color: var(--text-main);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 900px) {
+  .modal-content {
+    padding: 3rem 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+
+  #hero {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding-top: 7rem;
+  }
+
+  .hero-content h2 {
+    text-align: center;
+  }
+
+  .hero-content h1 {
+    font-size: 2.2rem;
+  }
+
+  .profile-pic {
+    max-width: 280px;
+  }
+
+  .modal-content {
+    width: 100%;
+    height: 100vh;
+    top: 0;
+    transform: translateX(-50%);
+    border-radius: 0;
+    padding: 4rem 1.5rem;
+    border: none;
+  }
+
+  @keyframes zoomUp {
+    from {
+      opacity: 0;
+      transform: translate(-50%, 50px);
+    }
+    to {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+  }
+}

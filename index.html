@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tadeus Tamus: Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="logo.png" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="logo-container">
+          <img src="logo.png" alt="logo" class="logo" />
+          Tadeus Tamus
+        </div>
+        <ul class="nav-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#connect">Connect</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section id="hero">
+      <div class="hero-content">
+        <h1><span class="highlight">AI Engineer & Data Scientist</span></h1>
+        <h2>Hi, I'm <span class="highlight-name">Tadeus Tamus</span></h2>
+        <p>
+          Software engineer specializing in AI application development, with
+          hands-on experience in NLP systems using Python, Transformers,
+          LangChain, and LangGraph
+        </p>
+        <a href="#projects" class="btn">View My Models & Work</a>
+      </div>
+      <div class="hero-image-container">
+        <img src="profile.JPG" alt="Tadeus Tamus" class="profile-pic" />
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="about-container">
+        <p>
+          Builder focused on practical AI products, with hands-on experience
+          through personal projects in LLM applications, RAG systems, model
+          evaluation, and ML deployment. Strong background in Python and
+          end-to-end development, from prototyping to deployment. Interested in
+          building AI systems that are useful, reliable, and easy to use.
+        </p>
+        <ul class="skills-list">
+          <li>Python & TypeScript</li>
+          <li>PyTorch & TensorFlow</li>
+          <li>LLMs & RAG Architecture</li>
+          <li>FastAPI & Flask</li>
+          <li>LangChain & LlamaIndex</li>
+          <li>MLOps (Docker, AWS, CI/CD)</li>
+          <li>Data Engineering (SQL, Pandas)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Featured AI Projects</h2>
+      <div class="project-grid">
+        <div
+          class="project-card"
+          data-title="Multi-Step AI Customer Support Agent"
+          data-video="https://www.w3schools.com/html/mov_bbb.mp4"
+          data-subtitle="Multi-Step Tool-calling with Guardrails."
+          data-tech="Python, LangChain, LangGraph, Gemini API, FastAPI"
+          data-desc="Developed a Retrieval-Augmented Generation (RAG) chatbot that securely semantic-searches through 10,000+ internal company documents. Features cited answers and integration with existing SSO platforms, reducing internal information lookup time by 70%."
+          data-link="https://github.com/Tedious8/Customer_Support_Agent"
+        >
+          <div class="project-rich-desc">
+            <p>
+              Built a multi-step AI agent that answers support questions,
+              retrieves knowledge base content, and decides when to escalate.
+            </p>
+            <p><strong>Key Achievements:</strong></p>
+            <ul>
+              <li>
+                Architected a 5-node LangGraph agent with conditional routing
+                across input guardrails, LLM reasoning, tool execution, and
+                output safety checks, completing end-to-end support resolution
+                in 2s average latency.
+              </li>
+              <li>
+                Implemented tool-calling workflows for FAQ semantic search,
+                order lookup simulation, and escalation routing, enabling the
+                agent to resolve order-status queries with 90% confidence and
+                zero guardrail violations in production runs.
+              </li>
+              <li>
+                Designed 9 rule-based guardrails covering legal threat
+                detection, PII leakage, chargeback disputes, hallucination
+                blocking, and agent-uncertainty auto-escalation, reducing unsafe
+                or unsupported responses before they reach users.
+              </li>
+            </ul>
+          </div>
+
+          <img src="cs.webp" class="project-image" />
+          <h3>Multi-Step AI Customer Support Agent</h3>
+          <p>
+            A multi-step AI agent that answers support questions, retrieves
+            knowledge base content, and decides when to escalate.
+          </p>
+          <button class="btn-small view-details-btn">View Details</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="connect">
+      <h2>Let's Connect</h2>
+      <div class="social-links">
+        <a
+          href="https://github.com/Tedious8"
+          target="_blank"
+          class="social-btn"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            width="24"
+            height="24"
+            stroke="currentColor"
+            stroke-width="2"
+            fill="none"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path
+              d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"
+            ></path>
+          </svg>
+          GitHub Profile
+        </a>
+
+        <a
+          href="https://linkedin.com/in/tadeustamus"
+          target="_blank"
+          class="social-btn"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            width="24"
+            height="24"
+            stroke="currentColor"
+            stroke-width="2"
+            fill="none"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path
+              d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+            ></path>
+            <rect x="2" y="9" width="4" height="12"></rect>
+            <circle cx="4" cy="4" r="2"></circle>
+          </svg>
+          LinkedIn Network
+        </a>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 Tadeus F. I. Tamus. All rights reserved.</p>
+    </footer>
+
+    <div id="project-modal" class="modal">
+      <div class="modal-overlay"></div>
+      <div class="modal-content">
+        <span class="close-btn">&times;</span>
+        <div id="modal-body" class="modal-inner-container"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
